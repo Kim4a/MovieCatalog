@@ -1,0 +1,254 @@
+.movie_dialog_container {
+
+  ::ng-deep .movie_card_dialog .p-dialog .p-dialog-header {
+    font-size: 24px;
+    margin: 15px 20px;
+  }
+
+  ::ng-deep .movie_card_dialog .p-dialog {
+    background-color: #FFFFFF;
+  }
+
+  ::ng-deep .p-dialog-mask {
+    background-color: rgba(0, 0, 0, 0.5);
+  }
+
+  .movie_img_btn {
+    width: 220px;
+    height: 330px;
+    //background-color: white;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+
+  .movie_info_container {
+    display: flex;
+    margin-bottom: 20px;
+
+    img {
+      width: 250px;
+      height: 380px;
+      margin-left: 20px;
+      border-radius: 6px
+    }
+
+    .movie_card_description {
+      margin-left: 30px;
+    }
+
+    p {
+      margin-top: 10px;
+
+      &:first-child {
+        margin-top: 0;
+        width: 290px;
+        line-height: 20px;
+      }
+
+      span {
+        font-weight: bold;
+      }
+      .genres_list{
+        font-weight: normal;
+      }
+    }
+
+    .movie_rate_container {
+      width: 40px !important;
+      height: 24px;
+      text-align: center;
+      margin-top: 10px;
+      padding-top: 3px;
+      background-color: #e3e0e0;
+      border-radius: 5px;
+
+      p {
+        font-size: 18px;
+        width: 100%;
+      }
+    }
+  }
+}
+
+
+@media screen and (max-width: 1920px) {
+
+}
+
+@media screen and (max-width: 1600px) {
+  .movie_dialog_container {
+    .movie_img_btn {
+      width: 244px;
+      height: 395px;
+
+    }
+  }
+}
+
+@media screen and (max-width: 1280px) {
+  .movie_dialog_container {
+    .movie_img_btn {
+      width: 232px;
+      height: 370px;
+    }
+  }
+}
+
+@media screen and (max-width: 1152px) {
+  .movie_dialog_container {
+    .movie_img_btn {
+      width: 206px;
+      height: 330px;
+    }
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .movie_dialog_container {
+    .movie_img_btn {
+      width: 230px;
+      height: 370px;
+    }
+  }
+}
+
+@media screen and (max-width: 980px) {
+  .movie_dialog_container {
+    .movie_img_btn {
+      width: 220px;
+      height: 330px;
+    }
+  }
+}
+
+@media screen and (max-width: 940px) {
+  .movie_dialog_container {
+    .movie_img_btn {
+      width: 207px;
+      height: 330px;
+    }
+
+    .movie_info_container {
+      .movie_card_description {
+        font-size: 14px;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 885px) {
+  .movie_dialog_container {
+    .movie_img_btn {
+      width: 195px;
+      height: 310px;
+    }
+  }
+}
+
+@media screen and (max-width: 832px) {
+  .movie_dialog_container {
+    .movie_img_btn {
+      width: 180px;
+      height: 280px
+    }
+  }
+}
+
+@media screen and (max-width: 780px) {
+  .movie_dialog_container {
+    .movie_img_btn {
+      width: 169px;
+      height: 260px;
+    }
+
+    .movie_info_container {
+      display: flex;
+      margin-bottom: 20px;
+
+      img {
+        width: 220px;
+        height: 350px;
+        margin-left: 20px;
+        border-radius: 6px
+      }
+
+      .movie_card_description {
+        margin-left: 20px;
+      }
+
+      p {
+        margin-top: 10px;
+
+        &:first-child {
+          margin-top: 0;
+          width: 260px;
+          line-height: 20px;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 730px) {
+  .movie_dialog_container {
+    .movie_img_btn {
+      width: 160px;
+      height: 251px;
+    }
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .movie_dialog_container {
+    .movie_img_btn {
+      width: 151px;
+      height: 240px;
+    }
+  }
+}
+
+@media screen and (max-width: 645px) {
+  .movie_dialog_container {
+    .movie_img_btn {
+      width: 145px;
+      height: 225px;
+    }
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .movie_dialog_container {
+
+    .movie_img_btn {
+      width: 169px;
+      height: 260px;
+    }
+
+    ::ng-deep .movie_card_dialog .p-dialog .p-dialog-header {
+      font-size: 18px;
+      margin: 15px 20px;
+    }
+
+    .movie_info_container {
+      font-size: 12px;
+      img {
+        width: 150px;
+        height: 260px;
+      }
+
+      .movie_card_description {
+        margin-left: 20px;
+        font-size: 12px;
+      }
+
+      p {
+        margin-top: 10px;
+
+        &:first-child {
+          width: 205px;
+          line-height: 16px;
+        }
+      }
+    }
+  }
+}

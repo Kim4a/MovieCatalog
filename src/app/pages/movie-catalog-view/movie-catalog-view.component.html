@@ -1,0 +1,18 @@
+<main>
+  <div class="title_container">
+    <h2>Каталог фильмов</h2>
+    <input placeholder="Поиск по названию" [(ngModel)]="searchMovie"
+           (input)="onSearch()" >
+  </div>
+
+  <div class="movie_list_container" >
+    <div class="movie_item" *ngFor="let movie of filteredMovies$ | async">
+        <app-movie-card [movie]="movie"></app-movie-card>
+      <div>
+        <h3>{{ movie.title }}</h3>
+        <p>{{movie.rate}}</p>
+      </div>
+    </div>
+  </div>
+
+</main>

@@ -1,0 +1,34 @@
+<div class="movie_dialog_container">
+  <img (click)="onClickShowDialog()" src="{{movie.image}}" class="movie_img_btn">
+  <p-dialog
+    header="{{movie.title}} ({{movie.ageLimit}}+)"
+    [(visible)]="visible"
+    [modal]="true"
+    [blockScroll]="true"
+    [dismissableMask]="true"
+    [style]="{ width: '38rem' }"
+    [breakpoints]="{
+    '768px': '34rem',
+    '576px': '26rem',
+    '480px': '20rem' }"
+    class="movie_card_dialog">
+
+    <div class="movie_info_container">
+      <img src="{{movie.image}}">
+
+      <div class="movie_card_description">
+        <p>
+          <span>Описание: </span>
+          {{ movie.description }}
+        </p>
+        <p><span>Год производства: </span> {{ movie.releaseYear }}</p>
+        <p><span>Страна: </span> {{ movie.country }}</p>
+        <p><span>Жанр: </span> <span class="genres_list">{{ getGenresString(movie.genres) }}</span></p>
+        <div class="movie_rate_container">
+          <p>{{ movie.rate }}</p>
+        </div>
+      </div>
+
+    </div>
+  </p-dialog>
+</div>

@@ -1,0 +1,196 @@
+main {
+  display: flex;
+  flex-direction: column;
+
+  .title_container {
+    margin: 10px;
+    display: flex;
+    justify-content: space-between;
+
+    h2 {
+      font-size: 36px;
+    }
+
+    input {
+      width: 220px;
+      margin-top: 3px;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      background-color: #e3e0e0;
+    }
+  }
+
+  .movie_list_container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px 20px;
+
+    .movie_item {
+      display: flex;
+      flex-direction: column;
+
+      div {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        flex: 1;
+
+        h3 {
+          padding-top: 7px;
+          width: 200px;
+          line-height: 20px;
+        }
+
+        p {
+          padding-top: 7px;
+          padding-bottom: 7px;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 1920px) {
+  main {
+    .title_container {
+      margin: 20px;
+    }
+  }
+}
+
+
+@media screen and (max-width: 1600px) {
+  main {
+    .title_container {
+      margin: 20px;
+    }
+  }
+}
+
+@media screen and (max-width: 1152px) {
+  main {
+    .movie_list_container {
+      gap: 5px 15px;
+      .movie_item {
+        div {
+          h3 {
+            font-size: 14px;
+            width: 185px;
+          }
+        }
+      }
+    }
+  }
+}
+
+
+@media screen and (max-width: 940px) {
+  main {
+    .title_container {
+      h2 {
+        font-size: 32px;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 885px) {
+  main {
+    .title_container {
+      margin: 15px;
+    }
+    .movie_list_container {
+      .movie_item {
+        div {
+          font-size: 14px;
+
+          h3 {
+            width: 175px;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 832px) {
+  main {
+    .movie_list_container {
+      .movie_item {
+        div {
+          h3 {
+            width: 155px;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 780px) {
+  main {
+    .title_container {
+      margin: 15px;
+      input{
+        width: 190px;
+      }
+    }
+    .movie_list_container {
+      .movie_item {
+        div {
+          h3 {
+            font-size: 12px;
+            width: 135px;
+          }
+
+          p {
+            font-size: 12px;
+          }
+        }
+      }
+    }
+  }
+}
+
+
+@media screen and (max-width: 730px) {
+  main {
+    .movie_list_container {
+      .movie_item {
+        div {
+          h3 {
+            width: 135px;
+            line-height: 15px;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 645px) {
+  main {
+    .title_container {
+      h2{
+        font-size: 28px;
+      }
+      input{
+        width: 170px;
+        height: 28px;
+      }
+    }
+    .movie_list_container {
+      gap: 5px 12px;
+      .movie_item {
+        div {
+          h3 {
+            font-size: 12px;
+            width: 130px;
+          }
+        }
+      }
+    }
+  }
+}
